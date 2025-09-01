@@ -1,0 +1,106 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+span{
+  display: flex;
+}
+.container{
+  height: 100vh;
+  width: 100%;
+  background-color: #8758ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.todo{
+  width: 100;
+  max-width: 540px;
+  background-color: #fff;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+.row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 5px;
+  border-right: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #8758ff;
+
+}
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+ font-size: 30px;
+}
+input{
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-weight: 14px;
+}
+button{
+  border: none;
+  outline: none;
+  padding: 16px 50px;
+  background: #8758ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+ 
+}
+.action-btn{
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  justify-content: end;
+  align-items: center;
+}
+.todo-list{
+   background-color: #8758ff;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+  animation: ease-in .5s SlideIn;
+}
+.text-todo{
+  font-size: 18px;
+  padding: 8px;
+}
+span{
+  color: #fff;
+  cursor: pointer;
+  align-items: center;
+}
+input{
+  font-size: 16px;
+}
+.edit-input{
+  color: #fff;
+  font-size: 18px;
+  
+}
+
+@keyframes SlideIn{
+  0%{
+    transform:translateY(-50px);
+    opacity: 0;
+  }
+  100%{
+      transform: translateY(0);
+      opacity: 1;
+  }
+
+}
